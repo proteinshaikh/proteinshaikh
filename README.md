@@ -2,7 +2,7 @@
 
 Senior Java backend engineer in Dubai, with 10 years of experience, mostly in banking and fintech.
 
-I work at Mashreq Bank, building microservices for business banking, money transfers and payment integrations, currently for Mashreq Pakistan. Before that: Innovations Group, Deloitte, IBM and LTIMindtree.
+I work at Mashreq Bank, building microservices for business banking, money transfers and payment integrations, currently for Mashreq Egypt. Before that: Innovations Group, Deloitte, IBM and LTIMindtree.
 
 ### Now building
 
