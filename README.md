@@ -6,7 +6,7 @@ I work at Mashreq Bank, building microservices for business banking, money trans
 
 ### Now building
 
-**[policy-assistant](https://github.com/proteinshaikh/policy-assistant)**: an AI assistant that answers questions from bank policy documents, built with Spring AI. It's how I'm learning LLMs and RAG hands-on. Next up is a React UI.
+**[policy-assistant](https://github.com/proteinshaikh/policy-assistant)**: an AI assistant that answers questions from bank policy documents, built with Spring AI. It's how I'm learning LLMs and RAG hands-on. I'm adding a React front end next.
 
 ### Tech
 
