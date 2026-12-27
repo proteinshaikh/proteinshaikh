@@ -6,7 +6,7 @@ I work at Mashreq Bank, building microservices for business banking, money trans
 
 ### Now building
 
-**[policy-assistant](https://github.com/proteinshaikh/policy-assistant)**: an AI assistant that answers questions from bank policy documents, built with Spring AI. It's how I'm learning LLMs and RAG hands-on. I'm adding a React front end next.
+**[policy-assistant](https://github.com/proteinshaikh/spring-ai-rag-policy-assistant)**: an AI assistant that answers questions from bank policy documents, built with Spring AI. It's how I'm learning LLMs and RAG hands-on. I'm adding a React front end next.
 
 ### Tech
 
@@ -22,4 +22,4 @@ Microsoft Certified: Azure Fundamentals
 
 I write about the stars. My first book, *A Companion to the Stars*, is out on Amazon.
 
-[LinkedIn](https://www.linkedin.com/in/zeeshanshaikh001/) · [Stack Overflow](https://stackoverflow.com/users/8742455/zeeshan-shaikh) · [Portfolio](https://www.proteinshaikh.com)
+[LinkedIn](https://www.linkedin.com/in/proteinshaikh/) · [Portfolio](https://www.proteinshaikh.com)
